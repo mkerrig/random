@@ -1,0 +1,2 @@
+Symphony worker check baseline.
+MWK-21 branch push test on pi/mwk-21-bash-guard-check.
